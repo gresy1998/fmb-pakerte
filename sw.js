@@ -1,6 +1,6 @@
 /* Service worker FMB KELUARGA PAK ERTE: hanya menyimpan berkas aplikasi (tampilan). DATA KEUANGAN TIDAK PERNAH disimpan di sini. */
-const CACHE = 'fmb-1795164986698';
-const FILES = ["./","chunk-m5wzxadp.js","app.css","chunk-vtmk1a7z.js","app.js","favicon.svg","index.html","chunk-e69d6qjr.js","chunk-xt9atfmc.js","chunk-w56bb42t.js","chunk-n41e95rt.js","chunk-aqedm11n.js","chunk-ke14x6zb.js","chunk-hkjg59mq.js","chunk-vsjmksfh.js","icons/logo.svg","icons/icon-maskable-512.png","icons/icon-192.png","icons/apple-touch-icon.png","icons/logo-maskable.svg","icons/icon-512.png","chunk-hwa37n4j.js","chunk-znrapejj.js","chunk-ksv1m2m7.js","chunk-55r9kqdn.js","manifest.webmanifest"];
+const CACHE = 'fmb-1796115431440';
+const FILES = ["./","chunk-7107s42s.js","app.css","chunk-nm2zgm4f.js","chunk-yxq9jw61.js","chunk-7xanxbw6.js","app.js","chunk-zz7jjy42.js","favicon.svg","chunk-acqej4e7.js","chunk-svee19k2.js","index.html","vercel.json","chunk-8vhw55yz.js","icons/logo.svg","icons/icon-maskable-512.png","icons/icon-192.png","icons/apple-touch-icon.png","icons/logo-maskable.svg","icons/icon-512.png","chunk-w7v3s9fr.js","chunk-mnqeekqt.js","chunk-wk0g8aew.js","chunk-t6mm3xf3.js","chunk-mat3y69k.js","chunk-7xnw3qmm.js","manifest.webmanifest"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
